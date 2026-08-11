@@ -1,0 +1,18 @@
+# Runtime/editor state that should not be committed if added later.
+*.log
+*.tmp
+*.swp
+.DS_Store
+.netrwhist
+clipboard_history.json
+tmp_files/
+
+# App state/cache directories.
+Cache/
+Code Cache/
+GPUCache/
+History/
+Local Storage/
+Session Storage/
+workspaceStorage/
+globalStorage/
